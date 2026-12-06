@@ -60,6 +60,51 @@
       mix-blend-mode: multiply;
       margin: 48px 0;
     }
+
+    .section-title {
+      width: 260px;
+      max-width: 100%;
+      mix-blend-mode: multiply;
+      margin: 64px 0 40px;
+    }
+
+    .columns {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+
+    .columns article {
+      display: flex;
+      flex-direction: column;
+      padding: 0 20px;
+      border-left: 2px dashed #1F1F1F;
+    }
+
+    .columns article:first-child {
+      border-left: none;
+      padding-left: 0;
+    }
+
+    .columns h3 {
+      font-family: "Space Grotesk", sans-serif;
+      font-weight: 500;
+      font-size: 22px;
+      margin: 0 0 12px;
+    }
+
+    .columns p {
+      font-size: 15px;
+      line-height: 1.65;
+      margin: 0;
+    }
+
+    .columns img {
+      width: 160px;
+      max-width: 100%;
+      margin: auto auto 0;
+      padding-top: 32px;
+      mix-blend-mode: multiply;
+    }
     
   </style>
 </head>
@@ -82,6 +127,36 @@
 
     <section class="key">
       <img src="key.png" alt="Handwritten key explaining how to read the map: past to future, the environment from healthy to dying, the seven impact colors, length, shape and thickness, the environment's limits, AI's journey, and the breaking point.">
+    </section>
+
+    <section class="behind">
+      <img class="section-title" src="behindthespiral.png" alt="Behind the Spiral">
+
+      <div class="columns">
+        <article>
+          <h3>Why a Spiral?</h3>
+          <p>The Perfect Spiral represents humanity's obsession with making the world "perfect" through AI. Like a spiral, this obsession traps the environment and pulls everything towards its center, in a pattern that never truly ends.</p>
+          <img src="frame7.png" alt="The final, chaotic spiral">
+        </article>
+
+        <article>
+          <h3>The Journey</h3>
+          <p>The map follows the journey of a single AI question, from my laptop, through data centers, and finally into the environment. The growing costs of AI are reflected in the spiral that wraps around the environment as it slowly drains, leaving it with no room to escape. The spiral's open-ended lines represent the never-ending continuity of human greed for AI.</p>
+          <img src="thejourney.png" alt="A gray spiral showing AI's journey">
+        </article>
+
+        <article>
+          <h3>The Breaking Point</h3>
+          <p>As AI's impacts grow, the black circle, or the environment's limits, grows thicker and pushes back, but AI keeps stretching it until the circle can no longer hold AI back and breaks.</p>
+          <img src="frame6.png" alt="The spiral breaking through the black circle">
+        </article>
+
+        <article>
+          <h3>Looking Closer</h3>
+          <p>At first glance, the map looks bright and colorful, but the closer you look, the more the colors become a monstrous figure, devouring the environment and revealing AI's hidden costs. And if you look closely enough, a small piece of the environment still remains at the center.</p>
+          <img src="closeup.png" alt="A close-up of the final spiral's center, with a tiny green ring">
+        </article>
+      </div>
     </section>
     
   </div>
