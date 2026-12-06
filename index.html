@@ -30,12 +30,35 @@
       line-height: 1.6;
       max-width: 620px;
     }
+
+        .map {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin: 64px 0;
+    }
+
+    .map img {
+      height: auto;
+      mix-blend-mode: multiply;
+    }
+
+    .map img:nth-child(1) { width: 6%; }
+    .map img:nth-child(2) { width: 8%; }
+    .map img:nth-child(3) { width: 9%; }
+    .map img:nth-child(4) { width: 11%; }
+    .map img:nth-child(5) { width: 13%; }
+    .map img:nth-child(6) { width: 16%; }
+    .map img:nth-child(7) { width: 20%; }
+    
   </style>
 </head>
 <body>
   <div class="page">
 
-    <img src="title" src="theperfectspiral.png" alt="The Perfect Spiral">
+    <img class="title" src="theperfectspiral.png" alt="The Perfect Spiral">
 
     <p class="question">In a world that prioritizes AI, how can a hand-drawn map make its hidden environmental costs visible and urgent?</p>
 
