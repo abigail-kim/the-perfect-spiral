@@ -116,23 +116,24 @@
       mix-blend-mode: multiply;
     }
 
-    .process {
-      margin-top: 96px;
+    .drafts {
+      display: flex;
+      gap: 32px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 16px;
     }
 
-    .drafts {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-      gap: 24px;
+    .drafts a {
+      flex: 0 0 auto;
+      scroll-snap-align: start;
     }
 
     .drafts img {
-      width: 100%;
-      height: 200px;
-      object-fit: contain;
-      background: #FFFFFF;
-      padding: 12px;
-      box-sizing: border-box;
+      display: block;
+      height: 420px;
+      width: auto;
+      mix-blend-mode: multiply;
     }
     
   </style>
@@ -192,21 +193,22 @@
       <img class="section-title" src="processdrafts.png" alt="Process drafts">
 
       <div class="drafts">
-        <img src="draft-1.png" alt="Process draft 1">
-        <img src="draft-2.png" alt="Process draft 2">
-        <img src="draft-3.png" alt="Process draft 3">
-        <img src="draft-4.png" alt="Process draft 4">
-        <img src="draft-5.png" alt="Process draft 5">
-        <img src="draft-6.png" alt="Process draft 6">
-        <img src="draft-7.png" alt="Process draft 7">
-        <img src="draft-8.png" alt="Process draft 8">
-        <img src="draft-9.png" alt="Process draft 9">
-        <img src="draft-10.png" alt="Process draft 10">
-        <img src="draft-11.png" alt="Process draft 11">
-        <img src="draft-12.png" alt="Process draft 12">
-        <img src="draft-13.png" alt="Process draft 13">
-        <img src="draft-14.png" alt="Process draft 14">
+        <a href="draft-1.png" target="_blank"><img src="draft-1.png" alt="Process draft 1"></a>
+        <a href="draft-2.png" target="_blank"><img src="draft-2.png" alt="Process draft 2"></a>
+        <a href="draft-3.png" target="_blank"><img src="draft-3.png" alt="Process draft 3"></a>
+        <a href="draft-4.png" target="_blank"><img src="draft-4.png" alt="Process draft 4"></a>
+        <a href="draft-5.png" target="_blank"><img src="draft-5.png" alt="Process draft 5"></a>
+        <a href="draft-6.png" target="_blank"><img src="draft-6.png" alt="Process draft 6"></a>
+        <a href="draft-7.png" target="_blank"><img src="draft-7.png" alt="Process draft 7"></a>
+        <a href="draft-8.png" target="_blank"><img src="draft-8.png" alt="Process draft 8"></a>
+        <a href="draft-9.png" target="_blank"><img src="draft-9.png" alt="Process draft 9"></a>
+        <a href="draft-10.png" target="_blank"><img src="draft-10.png" alt="Process draft 10"></a>
+        <a href="draft-11.png" target="_blank"><img src="draft-11.png" alt="Process draft 11"></a>
+        <a href="draft-12.png" target="_blank"><img src="draft-12.png" alt="Process draft 12"></a>
+        <a href="draft-13.png" target="_blank"><img src="draft-13.png" alt="Process draft 13"></a>
+        <a href="draft-14.png" target="_blank"><img src="draft-14.png" alt="Process draft 14"></a>
       </div>
+
     </section>
     
   </div>
