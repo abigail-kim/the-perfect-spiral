@@ -135,6 +135,37 @@
       width: auto;
       mix-blend-mode: multiply;
     }
+
+    .viewer {
+      border: none;
+      padding: 0;
+      background: transparent;
+      overflow: visible;
+    }
+
+    .viewer::backdrop {
+      background: rgba(31, 31, 31, 0.88);
+    }
+
+    .viewer img {
+      display: block;
+      max-width: 80vw;
+      max-height: 85vh;
+    }
+
+    .viewer button {
+      position: fixed;
+      background: none;
+      border: none;
+      color: #EDEAE2;
+      font-size: 56px;
+      cursor: pointer;
+      padding: 12px 20px;
+    }
+
+    .viewer .prev  { left: 24px;  top: 50%; transform: translateY(-50%); }
+    .viewer .next  { right: 24px; top: 50%; transform: translateY(-50%); }
+    .viewer .close { right: 24px; top: 16px; font-size: 44px; }
     
   </style>
 </head>
@@ -210,7 +241,50 @@
       </div>
 
     </section>
+
+<dialog class="viewer" id="viewer">
+      <button class="close" aria-label="Close">×</button>
+      <button class="prev" aria-label="Previous draft">‹</button>
+      <img id="viewer-img" src="" alt="">
+      <button class="next" aria-label="Next draft">›</button>
+    </dialog>
     
   </div>
+
+<script>
+    const links = [...document.querySelectorAll('.drafts a')];
+    const viewer = document.getElementById('viewer');
+    const viewerImg = document.getElementById('viewer-img');
+    let current = 0;
+
+    function show(i) {
+      current = (i + links.length) % links.length;
+      viewerImg.src = links[current].href;
+      viewerImg.alt = links[current].querySelector('img').alt;
+    }
+
+    links.forEach((link, i) => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        show(i);
+        viewer.showModal();
+      });
+    });
+
+    viewer.querySelector('.next').onclick = () => show(current + 1);
+    viewer.querySelector('.prev').onclick = () => show(current - 1);
+    viewer.querySelector('.close').onclick = () => viewer.close();
+
+    viewer.addEventListener('click', (e) => {
+      if (e.target === viewer) viewer.close();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (!viewer.open) return;
+      if (e.key === 'ArrowRight') show(current + 1);
+      if (e.key === 'ArrowLeft') show(current - 1);
+    });
+  </script>
+  
 </body>
 </html>
