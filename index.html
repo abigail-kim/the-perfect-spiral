@@ -61,6 +61,11 @@
     .map img:nth-child(7) { animation: spin 12s linear infinite; }
     .map img:nth-child(7) { width: 24%; transform: translate(0, -3px); }
 
+    @keyframes spin {
+      from { rotate: 0deg; }
+      to   { rotate: 360deg; }
+    }
+    
     .key img {
       display: block; 
       width: 90%;
