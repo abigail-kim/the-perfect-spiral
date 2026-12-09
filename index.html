@@ -53,6 +53,14 @@
     .map img:nth-child(4) { width: 10%; }
     .map img:nth-child(5) { width: 13%; transform: translate(0, -4px); }
     .map img:nth-child(6) { width: 19%; transform: translate(0, -1px); }
+        .map img:nth-child(7) {
+      animation: spin 40s linear infinite;
+    }
+
+    @keyframes spin {
+      from { rotate: 0deg; }
+      to   { rotate: 360deg; }
+    }
     .map img:nth-child(7) { width: 24%; transform: translate(0, -3px); }
 
     .key img {
